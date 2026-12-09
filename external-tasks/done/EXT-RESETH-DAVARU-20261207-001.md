@@ -1,7 +1,7 @@
 ---
 id: EXT-RESETH-DAVARU-20261207-001
 title: Sun-Prinzip: fünf Punkte aus der ethischen Prüfung in den Entwurf einarbeiten
-status: open
+status: done
 source: RESETH
 target: DAVARU
 created: 2026-12-07
@@ -39,3 +39,11 @@ docs/research/sun-principle.md berücksichtigt die fünf Punkte oder nennt den G
 ## Hinweise
 
 Automatisch gerouteter Folge-Request. Parent: `none`. Routing-Tiefe: 1/3. Kostenpolicy: `normal`. Aufwand: `medium`.
+
+## Erledigt
+
+2026-12-09 – Ökosystem-Kreislauf (Claude), Branch `claude/EXT-RESETH-DAVARU-20261207-001`.
+
+## Umgesetzt
+
+Alle fünf Punkte übernommen, keiner abgelehnt. `docs/research/sun-principle.md`: Leitprinzip um „Entwicklung bleibt möglich, Unterhaltung bleibt erlaubt“ ergänzt (Autorenwortlaut bleibt stehen), Sun-Abschnitt um die Anregungsregel (Anknüpfung an Genanntes, keine Wiederholung nach Nein); neuer Abschnitt „Nachschärfungen aus der ethischen Prüfung“ zu Unterhaltung, Nudging, Kennzeichnung simulierter Gegenseitigkeit (Speicherung, Löschung, Abschaltung, Anbieter-Asymmetrie), Minderjährigen (strengerer Maßstab, Ausarbeitung bei RESETH #7) und ausgesprochener Notlage (Verweis auf menschliche Hilfe). Offene Frage der Prüfung (Hinweis auf eingenommenen Raum vs. Paternalismus) als offen vermerkt; Verweis auf den RESETH-Anwendungsfall ergänzt.
